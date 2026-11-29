@@ -20,7 +20,6 @@ David is based in Miami, Florida and is available for senior mobile development,
 - [UAS Trakker Case Study](https://davidsilverlight.com/UAS-Trakker.html): GIS/drone search-and-rescue mapping app.
 - [Stratusphere API Builder Case Study](https://davidsilverlight.com/Stratusphere-API-Builder.html): Angular 9 + NgRx graphical query builder that lets Liquidware customers interrogate millions of rows of workspace telemetry without hand-writing REST calls.
 - [Time & Expense Case Study](https://davidsilverlight.com/Sherlock-Talent-Time-and-Expenses.html): React Native and TypeScript time-and-expense app with one-tap billable punch, offline-first sync, receipt OCR, and manager approvals in a neumorphic soft-UI system.
-- [Resume](https://davidsilverlight.com/David-Silverlight-Resume.html): David Silverlight's resume.
 
 ## Expertise
 

@@ -64,7 +64,7 @@ Delivered UX improvements, performance optimizations, and .NET MAUI-specific "he
 
 ---
 
-**Caffeinated Shark Labs** — Miami, FL | [Nov 2014 – Dec 2025](https://www.linkedin.com/in/AgenticAppDeveloper/)
+**Caffeinated Shark Labs** — Miami, FL | [2014 – 2025](https://www.linkedin.com/in/AgenticAppDeveloper/)
 *Principal Mobile Engineer & Founder*
 
 Independent consultancy delivering .NET MAUI and Xamarin.Forms development engagements for clients ranging from startups to enterprises. 30+ shipped apps showcased at DavidSilverlight.com. Selected client engagements (reverse chronological):
@@ -85,7 +85,7 @@ Independent consultancy delivering .NET MAUI and Xamarin.Forms development engag
 - **MVP Healthcare (MyMVP)** — healthcare app, 2021 – 2022
 - **Real Green Systems** — field-service app with GPS tracking, 2021
 - **BCBS My BluePrint** — Blue Cross Blue Shield member app, 2019 – 2020
-- **Marcel** — 2019
+- **Marcel** — 2018 – 2019
 - **Pet Pixie** — 2017
 - **Salon Scheduler** — appointment scheduling app, 2016 – 2017
 - **Kinship Navigator, Nalco Lock App, UASTrakker, MyLines, StagePro** — additional Xamarin.Forms applications
@@ -113,9 +113,9 @@ Contributed to T-Mobile Money, a customer-facing Banking-as-a-Service platform w
 
 ## FEATURED PROJECTS
 
-**Marcel — Xamarin.Forms** *(enterprise AI platform, 2019)*
+**Marcel — Xamarin.Forms** *(enterprise AI platform, 2018 – 2019)*
 
-Badged Microsoft contractor, based on the Microsoft campus, serving as a Xamarin developer on the team that built the initial release of Marcel — an AI-powered platform connecting 20,000+ employees and reinventing the way they work by helping people find collaborators, discover inspiring work, schedule meetings, improve work quality, and follow up on committed deliverables.
+Badged Microsoft contractor, based on the Microsoft campus, serving as a Xamarin developer on the team that built the initial release of Marcel — an AI-powered platform connecting 100,000+ employees and reinventing the way they work by helping people find collaborators, discover inspiring work, schedule meetings, improve work quality, and follow up on committed deliverables.
 
 - **Key features:** collaborator discovery, work/inspiration feed, meeting scheduling, quality and deliverable tracking
 - **Technologies:** Xamarin.Forms, Microsoft AI, Prism, RESTful services; built on Microsoft AI and delivered in partnership with Publicis.Sapient

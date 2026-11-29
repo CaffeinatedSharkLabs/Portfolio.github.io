@@ -51,7 +51,7 @@ Senior .NET MAUI engineer on gMobile, an Esri/ArcGIS-based field-inspection app.
 - **Impact:** ~30% fewer clicks per feature surfaced on the map, and eliminated ~20-second data-loading initializations, turning a sluggish flow into a crisp, responsive experience
 - **Technologies:** .NET MAUI, Prism, Esri ArcGIS Maps SDK, Telerik UI for .NET MAUI, SQLite
 
-**Caffeinated Shark Labs** — Miami, FL | [Nov 2014 – Dec 2025](https://www.linkedin.com/in/AgenticAppDeveloper/)
+**Caffeinated Shark Labs** — Miami, FL | [2014 – 2025](https://www.linkedin.com/in/AgenticAppDeveloper/)
 *Principal Mobile Engineer & Technical Lead*
 
 Independent consultancy leading .NET MAUI and Xamarin.Forms architecture, development, and migration for clients from startups to enterprises. Primary technical owner across design, delivery, and production support; mentor developers and enforce MVVM/SOLID standards. Selected engagements (reverse chronological):

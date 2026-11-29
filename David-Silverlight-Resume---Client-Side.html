@@ -17,9 +17,10 @@
   .contact { font-size: 10pt; color: var(--muted); margin: 0 0 3px; }
   .portfolio { font-size: 10pt; margin: 0 0 4px; }
   h2 {
-    font-size: 11.5pt; font-weight: 700; color: var(--accent);
-    text-transform: uppercase; letter-spacing: .6px;
-    margin: 16px 0 6px; padding-bottom: 3px; border-bottom: 2px solid var(--accent);
+    font-size: 12pt; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px;
+    color: #15457a; background: #eef3f8; border-left: 4px solid #15457a; border-bottom: 1px solid #d3deea;
+    padding: 5px 10px; margin: 17px 0 9px 0;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
   p { margin: 0 0 8px; }
   .skills p { margin: 0 0 5px; }
@@ -37,10 +38,17 @@
   hr { border: none; border-top: 1px solid var(--rule); margin: 10px 0; }
   a { color: var(--accent); text-decoration: none; }
   @media print {
-    body { padding: 0.4in 0.5in; font-size: 10.3pt; }
-    h2 { page-break-after: avoid; }
+    @page { margin: 0.4in 0.5in; }
+    body { padding: 0; font-size: 10.2pt; line-height: 1.3; }
+    li.kv, p.kv { font-size: 10.7pt; }
+    h2 { page-break-after: avoid; page-break-inside: avoid; margin: 11px 0 4px; }
+    h2.spaced { margin-top: 18px; }
+    p { margin: 0 0 5px; }
+    ul { margin: 2px 0 6px; }
+    li { margin: 0 0 2px; page-break-inside: avoid; }
+    .role { margin: 11px 0 1px; page-break-after: avoid; }
     .role, .job { page-break-inside: avoid; }
-    ul { page-break-inside: avoid; }
+    hr { margin: 10px 0; }
     a { color: #222; }
   }
 </style>
@@ -57,22 +65,16 @@
   <h2>Professional Summary</h2>
   <p>Agentic React &amp; Angular Developer specializing in building and modernizing large-scale enterprise applications across architecture, performance, UI and complex backend integration. Integrates Claude Code and GitHub Copilot into a continuously refined workflow that lifts both velocity and code quality. Years of hands-on development predating those tools is what makes that effective: knowing when AI output is sound, and when it quietly introduces security flaws, subtle logic errors, or maintainability risk.</p>
 
-  <h2>Professional Highlights</h2>
-  <p><b>Enterprise Client-Side Delivery.</b> Owns architecture, state management and performance on mission-critical React, Angular and Next.js applications across healthcare, staffing and enterprise-software clients.</p>
-  <p><b>Complex Data, Usable Interfaces.</b> Built a graphical query builder that lets customers interrogate 1.2M+ rows of telemetry with no schema knowledge, backed by a centralized NgRx store and a three-layer HTTP stack.</p>
-  <p><b>Remote Delivery at Scale.</b> A proven track record of delivering solutions in distributed teams via Teams, Slack, Azure DevOps and Git, across lead and contract engineering engagements.</p>
-
   <h2>Professional Experience</h2>
 
   <p class="role">React Developer (Contract) | ABA Therapy Clinical Platform</p>
   <p class="job"><span class="co">ATrack Solutions, Remote</span> &nbsp;|&nbsp; <span class="dates">2026</span></p>
-  <p>Contributed to ATrack's web-based ABA clinical workflow application, an all-in-one data-collection and clinical-practice platform for Applied Behavior Analysis (ABA) therapy and autism service providers. Built and extended Next.js front-end features against GraphQL and REST services, and designed a configurable application-support layer that triages the exceptions users encounter.</p>
+  <p>Contributed to ATrack's web-based clinical workflow application, an all-in-one data-collection and practice-management platform for Applied Behavior Analysis (ABA) therapy and autism service providers. Built and extended Next.js front-end features against GraphQL and REST services, and designed a configurable support layer that triages the exceptions users encounter.</p>
   <ul>
     <li>Developed reusable React components for clinical data-collection forms and session tracking</li>
     <li>Wired screens to GraphQL reads and REST writes, keeping data fetching colocated with the components that render it</li>
-    <li>Added Jest unit and integration coverage around clinical workflows to reduce regressions in an actively used product</li>
     <li class="kv"><b>Impact:</b> Cleared a substantial defect backlog and gave the team a reusable, swappable observability layer for triaging user-facing exceptions</li>
-    <li class="kv"><b>Tech Stack:</b> React, Next.js, GraphQL, REST, Jest, Sentry, UXCam</li>
+    <li class="kv"><b>Tech Stack:</b> React, Next.js (App Router, Server Components), TypeScript, GraphQL, TanStack Query, REST, Zod, Tailwind CSS, Vercel, Sentry</li>
     <li class="kv"><b>App Case Study:</b> <a href="https://DavidSilverlight.com/ATrack-Mobile.html">https://DavidSilverlight.com/ATrack-Mobile.html</a></li>
   </ul>
   <hr>
@@ -81,10 +83,10 @@
   <p class="job"><span class="co">Kudurru Stone, Remote</span> &nbsp;|&nbsp; <span class="dates">2026</span></p>
   <p>Delivered UI changes and defect resolution across the Kudurru Stone Web Client, the React front end of a land-surveying project management platform. Work centered on the Client Portal: firm-branded intake forms assembled from configurable field types, each submission returning a tracking reference and converting into a project without re-entry.</p>
   <ul>
-    <li>Built dynamic form rendering from field-type definitions (text, email, phone, dropdown, checkbox, long description) with required/optional validation and a live preview before publish</li>
+    <li>Built dynamic form rendering from configurable field-type definitions, with required/optional validation and a live preview before publish</li>
     <li>Refined layout and resolved defects across portal screens, including passwordless magic-link sign-in and per-client file exchange folders</li>
-    <li class="kv"><b>Impact:</b> Turned phone, email and voicemail intake into structured, reference-tracked requests that convert straight into scheduled projects, removing the re-entry step between client submission and job setup</li>
-    <li class="kv"><b>Tech Stack:</b> React, TypeScript, React Hook Form with schema validation, TanStack Query, React Router, Vite, Jest and React Testing Library, REST against ASP.NET Core</li>
+    <li class="kv"><b>Impact:</b> Turned phone, email and voicemail intake into reference-tracked requests that convert straight into scheduled projects, removing re-entry between submission and job setup</li>
+    <li class="kv"><b>Tech Stack:</b> React, TypeScript, React Hook Form, Zod, TanStack Query, React Router, Vite, Jest, React Testing Library, REST, ASP.NET Core</li>
     <li class="kv"><b>App Case Study:</b> <a href="https://davidsilverlight.com/Kudurru-Stone-Web-Client.html">https://davidsilverlight.com/Kudurru-Stone-Web-Client.html</a></li>
   </ul>
   <hr>
@@ -96,7 +98,6 @@
     <li>Integrated GraphQL APIs for efficient, precise data fetching, and collaborated with .NET (ASP.NET Core / Web API) backend developers to deliver secure, scalable services</li>
     <li>Managed application state with Redux/Context API and consumed both GraphQL and REST endpoints following a maintainable, componentized architecture</li>
     <li>Optimized performance and responsiveness via lazy loading</li>
-    <li>Wrote unit and integration tests with Jest to ensure reliability and reduce regressions</li>
     <li class="kv"><b>Impact:</b> Delivered one TypeScript codebase serving both iOS and Android, with offline-tolerant capture so a billable hour is never lost to a failed request</li>
     <li class="kv"><b>Tech Stack:</b> React Native, TypeScript, GraphQL, REST, .NET / ASP.NET Core, Redux/Context API, Jest</li>
     <li class="kv"><b>App Case Study:</b> <a href="https://DavidSilverlight.com/Sherlock-Talent-Time-and-Expenses.html">https://DavidSilverlight.com/Sherlock-Talent-Time-and-Expenses.html</a></li>
@@ -108,12 +109,10 @@
   <p>Developed the API Builder, a graphical query builder for Stratusphere's REST API that replaced hand-written calls and database-schema knowledge, plus an "Inspector" tool for scoping queries by data type (users, machines, applications, network) with refined column and filter controls.</p>
   <p class="sub">Architecture Highlights</p>
   <ul>
-    <li>Designed and implemented a modular Angular 9 SPA with lazy components, and scroll-position restoration</li>
-    <li>Built a centralized NgRx store with separate builder, users, and spotChecks slices; authored 20+ reducer handlers and async effects for session verification, inspector metadata, and basis-name fetching</li>
-    <li>Architected a three-layer HTTP stack: DataService (raw HTTP with retry logic and localStorage caching), ApiService (business logic, RxJS Subject-based pub/sub), and BuilderService (CRUD endpoints), reducing component coupling and enabling offline-first caching of inspector metadata</li>
-    <li>Established dynamic UI theming (dark/light mode, multiple color schemes) via DOM stylesheet replacement and PrimeNG ::ng-deep overrides</li>
-    <li>Built an i18n pipeline via TranslationService with JSON locale files and a dedicated Languages module supporting runtime locale switching</li>
-    <li>Delivered CSV/JSON export, clipboard copy, query history (localStorage), and saveable/shareable favorite queries via URL-encoded query parameters</li>
+    <li>Designed a modular Angular 9 SPA with lazy components and scroll-position restoration</li>
+    <li>Built a centralized NgRx store across builder, users and spotChecks slices, with 20+ reducer handlers and async effects</li>
+    <li>Architected a three-layer HTTP stack (DataService, ApiService, BuilderService) that cut component coupling and enabled offline-first caching of inspector metadata</li>
+    <li>Delivered dynamic theming, JSON-backed i18n with runtime locale switching, CSV/JSON export and shareable queries</li>
   </ul>
   <p class="kv"><b>Impact:</b> Put 1.2M+ rows of workspace telemetry within reach of customers with no knowledge of the REST API or the underlying schema</p>
   <p class="kv"><b>Tech Stack:</b> Angular 9, NgRx 9, RxJS 6, PrimeNG, TypeScript 3.8, Chart.js, AmCharts 4, XLSX, Jasmine/Karma, HTML5 localStorage/Cookies</p>
@@ -123,41 +122,19 @@
   <div class="skills">
     <p><b>Frameworks &amp; Platforms:</b> React, Next.js, Angular, React Native, Expo, ASP.NET Core, Node, iOS, Android</p>
     <p><b>Languages:</b> TypeScript, JavaScript (ES2023), C#, HTML/CSS, SQL</p>
-    <p><b>Architecture &amp; Patterns:</b> Component Architecture, Redux, NgRx, RxJS, Context API, Dependency Injection, REST, GraphQL, Apollo Client, Offline-First Sync, i18n</p>
-    <p><b>Tooling:</b> VS Code, WebStorm, Vite, Webpack, Angular CLI, npm/pnpm, ESLint, Prettier, Git, Azure DevOps, Postman, Swagger/OpenAPI, Jest, React Testing Library, Jasmine/Karma, Cypress, Chrome DevTools</p>
+    <p><b>Architecture &amp; Patterns:</b> Component Architecture, Redux, NgRx, RxJS, Context API, Dependency Injection, REST, GraphQL, Offline-First Sync, i18n</p>
+    <p><b>Tooling:</b> Claude Code, GitHub Copilot, VS Code, WebStorm, Vite, Angular CLI, npm/pnpm, ESLint, Prettier, Git, Azure DevOps, Postman, Swagger/OpenAPI, Jest, React Testing Library, Jasmine/Karma, Cypress</p>
   </div>
 
   <h2>Applications Developed in Other Frameworks</h2>
-  <p class="sub">.NET MAUI</p>
-  <ul>
-    <li><b>RamTech gMobile</b> (2025 – Present): Esri/ArcGIS field app for data collection and asset inspection</li>
-    <li><b>Safe4Dogs</b>: open-source app telling dog owners which foods are safe, doubling as a teaching codebase</li>
-    <li><b>UPS Mobile Delivery</b> (2023 – 2024): package scanning on the DIAD 6 driver handheld</li>
-    <li><b>Kinship Navigator</b>: subsidy and emergency financial assistance applications for kinship caregivers</li>
-    <li><b>DCPro</b>: turns a dry-cleaning facility floor plan into a live heat map of traffic and equipment zones</li>
-  </ul>
-  <p class="sub">Xamarin.Forms</p>
-  <ul>
-    <li><b>Marcel</b> (2019): AI platform connecting 100,000 employees to collaborators, meetings and deliverables</li>
-    <li><b>MVP Health Care</b> (2021 – 2022): Gia member app for virtual care, provider search, ID cards and claims</li>
-    <li><b>BCBS My BluePrint</b> (2019 – 2020): member app performance, accessibility and App Store assessment</li>
-    <li><b>T-Mobile Money</b> (2017 – 2019): Banking-as-a-Service platform spanning 300+ screens</li>
-    <li><b>Salon Scheduler</b> (2016 – 2017): Clover POS appointment scheduling with SMS reminders</li>
-    <li><b>B4UFly</b> (2016 – 2017): drone situational awareness for airspace and nearby airports</li>
-    <li><b>Sherlock Talent</b>: job-search companion with conversational UI, job and event search, hiring tools</li>
-  </ul>
+  <p><b>.NET MAUI:</b>&nbsp; RamTech gMobile (2025 – Present), UPS Mobile Delivery (2023 – 2024), Kinship Navigator, DCPro, Safe4Dogs</p>
+  <p><b>Xamarin.Forms:</b>&nbsp; MVP Health Care (2021 – 2022), Marcel (2018 – 2019), BCBS My BluePrint (2019 – 2020), T-Mobile Money (2017 – 2019), Salon Scheduler (2016 – 2017), B4UFly (2016 – 2017), Sherlock Talent</p>
+  <p>These applications and others I have developed can be found at <a href="https://www.DavidSilverlight.com">www.DavidSilverlight.com</a></p>
 
-  <h2>Developer Community</h2>
-  <ul>
-    <li>Led the South Florida Mobile &amp; Cross-Platform Developers Group for 5 years, meeting monthly at Microsoft</li>
-    <li>Presented at CodeCamp 2024 and South Florida DevCon 2022</li>
-    <li><b>NonProfitWays</b>: connects developers with nonprofits to build free websites</li>
-    <li><b>Community Credit</b>: rewards site where developers earn points for community contributions</li>
-  </ul>
-
-  <h2>Education</h2>
-  <p><b>Florida International University</b>, Miami, FL&nbsp;&nbsp;|&nbsp;&nbsp;B.S., Computer Science</p>
-  <p><b>Broward Community College</b>, Miami, FL&nbsp;&nbsp;|&nbsp;&nbsp;Associate of Arts</p>
+  <h2>Education &amp; Community</h2>
+  <p><b>Developer Community:</b>&nbsp; Led the South Florida Mobile &amp; Cross-Platform Developers Group for 5 years; speaker at CodeCamp 2024 and South Florida DevCon 2022</p>
+  <p><b>Community Projects:</b>&nbsp; NonProfitWays, pairing developers with nonprofits, and Community Credit, rewarding contributions</p>
+  <p><b>Education:</b>&nbsp; Florida International University, Miami, FL, B.S., Computer Science&nbsp;&nbsp;|&nbsp;&nbsp;Broward Community College, Miami, FL, Associate of Arts</p>
 
 </body>
 </html>
