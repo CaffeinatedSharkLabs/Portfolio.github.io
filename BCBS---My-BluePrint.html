@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BCBS My BluePrint Case Study | Xamarin.Forms Healthcare App Analysis | David Silverlight</title>
-<meta name="description" content="Case study: performance, accessibility, and App Store analysis of the Blue Cross Blue Shield My BluePrint member app, delivered as a prioritized remediation roadmap.">
+<title>BCBS My BluePrint Case Study | React Native Healthcare App Analysis | David Silverlight</title>
+<meta name="description" content="Case study: performance, accessibility, and coding-standards analysis of the Blue Cross Blue Shield My BluePrint member app, delivered as a prioritized remediation roadmap.">
 <link rel="canonical" href="https://davidsilverlight.com/BCBS---My-BluePrint.html">
 <meta property="og:type" content="article">
 <meta property="og:title" content="BCBS My BluePrint Case Study | David Silverlight">
-<meta property="og:description" content="Performance, accessibility, and App Store analysis of the BCBS My BluePrint member app — a prioritized remediation roadmap.">
+<meta property="og:description" content="Performance, accessibility, and coding-standards analysis of the BCBS My BluePrint member app — a prioritized remediation roadmap.">
 <meta property="og:url" content="https://davidsilverlight.com/BCBS---My-BluePrint.html">
 <meta property="og:image" content="https://davidsilverlight.com/images/og-david-silverlight-portfolio.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -56,6 +56,7 @@
   .m2 .fill{width:78%; background:linear-gradient(90deg,var(--blue),var(--sky));}
   .m3 .fill{width:45%; background:linear-gradient(90deg,#e0736b,#f0968f);}
   .m4 .fill{width:88%; background:linear-gradient(90deg,var(--green),#9bd36a);}
+  .m5 .fill{width:55%; background:linear-gradient(90deg,var(--navy),#3d7795);}
 
   section{padding:56px 0;}
   .kicker{font-size:12px; font-weight:800; letter-spacing:2.5px; text-transform:uppercase; color:var(--blue);}
@@ -109,17 +110,18 @@
 <header class="hero">
   <div class="wrap">
     <div>
-      <span class="eyebrow">📊 Xamarin.Forms · Healthcare · App Analysis</span>
+      <span class="eyebrow">📊 React Native · Healthcare · App Analysis</span>
       <h1>BCBS <span>My BluePrint</span></h1>
       <div class="rule"></div>
-      <p class="lead">A deep, structured analysis of the Blue Cross Blue Shield member app — turning performance data, store feedback, exception patterns and accessibility gaps into a clear, prioritized roadmap for what to fix, and when.</p>
-      <div class="tags"><span>Performance</span><span>App Store Feedback</span><span>Engagement</span><span>Exception Resolution</span><span>Accessibility</span></div>
+      <p class="lead">A deep, structured analysis of the Blue Cross Blue Shield member app — turning performance data, code-quality findings, exception patterns and accessibility gaps into a clear, prioritized roadmap for what to fix, and when.</p>
+      <div class="tags"><span>Performance</span><span>Coding Standards</span><span>Engagement</span><span>Exception Resolution</span><span>Accessibility</span></div>
     </div>
     <div class="art">
       <div class="scorecard">
         <h4>App Health Scorecard</h4>
         <div class="sub">Baseline assessment · My BluePrint Mobile</div>
-        <div class="metric m1"><div class="lab"><span>Performance</span><span>Needs work</span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="metric m1"><div class="lab"><span>Performance</span><span>Exceeds target</span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="metric m5"><div class="lab"><span>Coding Standards</span><span>Needs work</span></div><div class="track"><div class="fill"></div></div></div>
         <div class="metric m2"><div class="lab"><span>Engagement</span><span>Opportunity</span></div><div class="track"><div class="fill"></div></div></div>
         <div class="metric m3"><div class="lab"><span>Top Exceptions</span><span>High priority</span></div><div class="track"><div class="fill"></div></div></div>
         <div class="metric m4"><div class="lab"><span>Accessibility</span><span>Target</span></div><div class="track"><div class="fill"></div></div></div>
@@ -134,7 +136,7 @@
     <div class="center"><span class="kicker">The analysis</span><h2 class="sec">Five lenses on app quality</h2><div class="rule"></div><p class="sec-sub" style="margin-top:16px;">The assessment examined the My BluePrint experience across five dimensions — each scored, evidenced, and translated into concrete, actionable findings.</p></div>
     <div class="pillars" style="margin-top:36px;">
       <div class="pill3"><div class="ic">⚡</div><h3>Performance</h3><p>Profiled responsiveness, load times, and bottlenecks affecting day-to-day member use.</p></div>
-      <div class="pill3"><div class="ic">⭐</div><h3>App Store Feedback</h3><p>Mined ratings and reviews to surface recurring themes and member pain points.</p></div>
+      <div class="pill3"><div class="ic">📐</div><h3>Coding Standards and Best Practices</h3><p>Reviewed architecture, patterns and test coverage against the conventions that keep future changes cheap.</p></div>
       <div class="pill3"><div class="ic">📈</div><h3>Customer Engagement</h3><p>Identified opportunities to deepen usage, retention, and self-service adoption.</p></div>
       <div class="pill3"><div class="ic">🛠️</div><h3>Exception Resolution</h3><p>Ranked high-frequency crashes and errors by impact for targeted remediation.</p></div>
       <div class="pill3"><div class="ic">♿</div><h3>Accessibility</h3><p>Audited compliance gaps to ensure the app is usable by every member.</p></div>
@@ -152,7 +154,7 @@
       <div class="phases">
         <div class="phase p1"><span class="when">Phase 1 · Now</span><h3>Stabilize</h3><p>Resolve the highest-frequency exceptions and critical performance issues impacting members most.</p></div>
         <div class="phase p2"><span class="when">Phase 2 · Next</span><h3>Comply</h3><p>Close accessibility gaps to meet compliance and make the app usable for everyone.</p></div>
-        <div class="phase p3"><span class="when">Phase 3 · Then</span><h3>Refine</h3><p>Address recurring App Store feedback themes and polish the rough edges members flagged.</p></div>
+        <div class="phase p3"><span class="when">Phase 3 · Then</span><h3>Refine</h3><p>Align the codebase with agreed standards and pay down the patterns that slow every future change.</p></div>
         <div class="phase p4"><span class="when">Phase 4 · Ongoing</span><h3>Grow</h3><p>Roll out engagement enhancements that increase adoption and long-term retention.</p></div>
       </div>
       <div class="prio">🎯 Each area scheduled by timeframe and priority — critical issues first, improvements next.</div>
@@ -180,8 +182,8 @@
   <div class="wrap">
     <span class="kicker">Approach &amp; deliverable</span>
     <h2 class="sec">From assessment to actionable plan</h2>
-    <p class="sec-sub">The engagement paired hands-on evaluation of the Xamarin.Forms app with data from the stores and telemetry — packaged as a prioritized roadmap the team could execute against with confidence.</p>
-    <div class="stack"><span>Xamarin.Forms</span><span>Performance Profiling</span><span>App Store Analytics</span><span>Exception Triage</span><span>Accessibility Audit</span><span>Prioritized Roadmap</span></div>
+    <p class="sec-sub">The engagement paired hands-on evaluation of the React Native app with data from the stores and telemetry — packaged as a prioritized roadmap the team could execute against with confidence.</p>
+    <div class="stack"><span>React Native</span><span>Performance Profiling</span><span>Exception Triage</span><span>Accessibility Audit</span><span>Code Review &amp; Standards</span><span>Prioritized Roadmap</span></div>
   </div>
 </section>
 

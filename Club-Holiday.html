@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Club Holiday Case Study | Xamarin.Forms Loyalty App for Holiday Oil | David Silverlight</title>
-<meta name="description" content="Case study: Xamarin.Forms loyalty app for Holiday Oil's 60+ Utah stores — points with a scannable barcode, coupons, punch-card clubs, live fuel prices, and in-car wash activation.">
+<title>Club Holiday Case Study | React Native Loyalty App for Holiday Oil | David Silverlight</title>
+<meta name="description" content="Case study: React Native and Expo loyalty app for Holiday Oil's 60+ Utah stores — points with a scannable barcode, coupons, punch-card clubs, live fuel prices, and in-car wash activation.">
 <link rel="canonical" href="https://davidsilverlight.com/Club-Holiday.html">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Club Holiday Case Study | David Silverlight">
-<meta property="og:description" content="Xamarin.Forms loyalty app for Holiday Oil's 60+ Utah stores — points, scannable barcode, coupons, punch-card clubs, live fuel prices, and in-car wash activation.">
+<meta property="og:description" content="React Native and Expo loyalty app for Holiday Oil's 60+ Utah stores — points, scannable barcode, coupons, punch-card clubs, live fuel prices, and in-car wash activation.">
 <meta property="og:url" content="https://davidsilverlight.com/Club-Holiday.html">
 <meta property="og:image" content="https://davidsilverlight.com/images/og-david-silverlight-portfolio.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -164,8 +164,8 @@
   .band{background:linear-gradient(165deg,var(--maroon) 0%, #3c080c 100%); border-top:1px solid rgba(255,210,63,.3);}
   .stack{display:flex; flex-wrap:wrap; gap:10px; margin-top:26px;}
   .stack span{font-size:13px; letter-spacing:.6px; color:var(--cream); background:rgba(0,0,0,.3); border:1px solid rgba(255,210,63,.35); padding:9px 18px; border-radius:30px;}
-  .maui-note{margin-top:28px; border-left:3px solid var(--gold); background:rgba(0,0,0,.25); border-radius:0 12px 12px 0; padding:18px 22px; max-width:760px;}
-  .maui-note p{margin:0; color:#f3ddd2; font-size:14.5px;}
+  .ship-note{margin-top:28px; border-left:3px solid var(--gold); background:rgba(0,0,0,.25); border-radius:0 12px 12px 0; padding:18px 22px; max-width:760px;}
+  .ship-note p{margin:0; color:#f3ddd2; font-size:14.5px;}
 
   footer{padding:36px 0 50px; text-align:center; color:var(--mut); font-size:12.5px; letter-spacing:1px;}
   footer a{text-decoration:none;}
@@ -261,7 +261,7 @@
       <div class="rolecard">
         <span class="kick" style="color:#ffdf87;">My Role</span>
         <h3>Sole Mobile Developer</h3>
-        <p>End-to-end delivery of the mobile app: architecture, UI, loyalty and barcode features, REST integration, mapping and store services — shipped to both app stores from a single Xamarin.Forms codebase.</p>
+        <p>End-to-end delivery of the mobile app: architecture, UI, loyalty and barcode features, REST integration, mapping and store services — shipped to both app stores from a single React Native and Expo codebase.</p>
         <div class="tg"><span>Architecture</span><span>UI / UX build</span><span>REST integration</span><span>Maps &amp; GPS</span><span>Barcode engine</span><span>Store delivery</span></div>
       </div>
     </div>
@@ -369,12 +369,12 @@
   <div class="in">
     <span class="kick" style="color:#ffdf87;">Chapter 06</span>
     <h2 class="t">Under the <em>Hood</em></h2>
-    <p class="lead" style="color:#f3ddd2;">One C# codebase delivering native iOS and Android experiences — MVVM-structured, service-driven, and built for register-speed startup.</p>
+    <p class="lead" style="color:#f3ddd2;">One TypeScript codebase delivering native iOS and Android experiences — typed end to end, service-driven, and built on the Hermes engine for register-speed startup.</p>
     <div class="stack">
-      <span>Xamarin.Forms</span><span>C# / .NET</span><span>MVVM</span><span>RESTful Services</span><span>Xamarin.Essentials</span><span>Maps &amp; Geolocation</span><span>On-device Barcode Rendering</span><span>iOS &amp; Android</span>
+      <span>React Native</span><span>Expo</span><span>TypeScript</span><span>Hermes</span><span>Expo Router</span><span>Zustand</span><span>TanStack Query</span><span>expo-sqlite</span><span>RESTful Services</span><span>Maps &amp; Geolocation</span><span>On-device Barcode Rendering</span><span>Sentry</span><span>Jest &amp; Detox</span><span>EAS Build &amp; Update</span><span>GitHub Actions</span><span>iOS &amp; Android</span>
     </div>
-    <div class="maui-note">
-      <p><b style="color:var(--gold);">Framework lineage:</b> Club Holiday was built on Xamarin.Forms — the framework .NET MAUI directly evolved from. The same MVVM architecture, XAML UI patterns and service abstractions used here are the foundation of my current .NET MAUI work, where these skills transfer one-for-one.</p>
+    <div class="ship-note">
+      <p><b style="color:var(--gold);">Shipping pipeline:</b> Builds were produced by EAS Build and released through EAS Update, so a copy fix or coupon-logic correction reached members over the air without waiting on an app-store review. Detox end-to-end suites and Jest unit tests ran on every push through GitHub Actions, and Sentry turned production crashes into stack-traced issues against the exact release that caused them.</p>
     </div>
   </div>
 </section>
